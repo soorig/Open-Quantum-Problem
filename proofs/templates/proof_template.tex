@@ -1,0 +1,56 @@
+% =============================================================================
+% Open Quantum Walk Problems — Independent Proof / Draft Template (.tex)
+% =============================================================================
+% Title:        <Short Descriptive Title>
+% Track:        <Viren's Conjecture | DRG Uniform Average Mixing>
+% Author(s):    <Name(s), optional affiliation>
+% Date:         <YYYY-MM-DD>
+% Status:       <DRAFT | PARTIAL | VERIFIED-BY-SCRIPT | PEER-CHECKED>
+% AI Tools:     <Disclose AI tools used, or write "None">
+% Verification: <Link to script in verification/ or "Manual check only">
+% License:      CC-BY-4.0 (unless noted otherwise)
+% =============================================================================
+
+\documentclass[11pt]{article}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{<Title of Note or Proof>}
+\author{<Author Name(s)>}
+\date{<YYYY-MM-DD>}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Briefly state the exact claim, the graph family considered, and the current verification status.
+\end{abstract}
+
+\section{Definitions and Setup}
+State all definitions, adjacency/Hamiltonian conventions, and parameter restrictions unambiguously.
+
+\section{Main Claim}
+\begin{conjecture}[or Theorem / Lemma]
+State the exact claim with explicit quantifiers.
+\end{conjecture}
+
+\section{Proof / Proof Sketch}
+\begin{proof}
+Write the argument clearly. Mark any unproven sub-step or heuristic leap explicitly with \textbf{[GAP]} or \textbf{[TODO]}.
+\end{proof}
+
+\section{AI-Assistance and Verification Log}
+\begin{itemize}
+  \item \textbf{AI tools used:} <e.g., model name / none>
+  \item \textbf{Computational check:} <e.g., \texttt{verification/.../test\_*.py}>
+  \item \textbf{Known gaps / edge cases:} <list or "None identified yet">
+\end{itemize}
+
+\end{document}

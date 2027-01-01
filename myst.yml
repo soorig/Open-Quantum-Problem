@@ -1,0 +1,40 @@
+version: 1
+project:
+  id: open-quantum-walk-problems
+  title: Open Quantum Walk Problems
+  description: >-
+    Open research hub for AI-assisted proofs, LaTeX drafts (.tex), and
+    reproducible Python verification scripts on quantum walk open problems.
+  keywords:
+    - quantum walk
+    - combinatorics
+    - distance-regular graphs
+    - strongly regular graphs
+    - uniform average mixing
+    - AI-assisted proof
+  authors:
+    - name: Community Contributors
+  license: CC-BY-4.0
+  bibliography:
+    - references.bib
+  toc:
+    - file: docs/index.md
+    - title: Open Problems
+      children:
+        - file: docs/problems/viren-conjecture.md
+        - file: docs/problems/drg-uniform-mixing.md
+    - title: Verification & Workflow
+      children:
+        - file: docs/verification-guide.md
+        - file: docs/sessions/kickoff.md
+        - file: CONTRIBUTING.md
+site:
+  template: book-theme
+  options:
+    folders: true
+    logo_text: Open Quantum Walk Problems
+    # Uncomment and update after creating the GitHub repository:
+    # twitter: ""
+    # actions:
+    #   - title: Discuss on GitHub
+    #     url: https://github.com/<USERNAME>/Open-Quantum-Problem/discussions
