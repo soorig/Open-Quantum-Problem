@@ -2,7 +2,7 @@
 
 An open, community-driven research repository for discussing and verifying open problems in **quantum walks**, bridging combinatorics, theoretical physics, and computer science.
 
-This hub is **separate from** Musung Kang's personal [Research Notes Blog](https://soorig.github.io/research-blog-qc/). It is structured specifically for **independent contributions**, **AI-assisted proofs**, **`.tex` drafts**, and **reproducible Python verification scripts**.
+It is structured specifically for **independent contributions**, **AI-assisted proofs**, **`.tex` drafts**, and **reproducible Python verification scripts**.
 
 ## Active Tracks
 
